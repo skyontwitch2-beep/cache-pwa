@@ -1567,7 +1567,7 @@ async function play(g){
  if(g.type==='tube'){const x=S.videos.find(v=>v.key===S.last)||S.videos.at(-1);if(x)return watch(x.key);
   // open YouTube site locked in player like a game
   g={...g,type:'app',url:'https://www.youtube.com/'}}
- const f=document.createElement('iframe');f.allow='fullscreen; gamepad; autoplay; encrypted-media; pointer-lock; clipboard-write';
+ const f=document.createElement('iframe');f.allow='fullscreen; gamepad; autoplay; encrypted-media; pointer-lock; clipboard-write; cross-origin-isolated';
  try{
   if(g.type==='built'){f.sandbox='allow-scripts';f.srcdoc=builtDoc(g.id)}
   else if(g.type==='file'){f.sandbox='allow-scripts allow-pointer-lock';toast('Loading…');f.srcdoc=await fileDoc(g)}

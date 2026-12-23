@@ -10,6 +10,10 @@ Hosting:
 Upload the entire folder to a static HTTPS host. Open its URL in Chrome or Edge,
 then use the browser menu to install Cache. Do not open index.html as a file if
 you want installation or offline support; service workers require HTTPS or localhost.
+GitHub Pages does not support the COOP/COEP response headers required by some
+games. The included netlify.toml sets them for Netlify hosting. COEP credentialless
+can omit cookies from cross-origin requests that do not use CORS. Before changing
+hosts, export a backup; browser data does not transfer between site origins.
 
 Games:
 Use Settings > Backup > Export backup in the existing browser version to create

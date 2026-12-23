@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cache-pwa-v4';
+const CACHE_NAME = 'cache-pwa-v5';
 const APP_ASSETS = [
   './index.html',
   './manifest.webmanifest',

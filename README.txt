@@ -21,3 +21,5 @@ Use Settings > Backup > Export backup in the existing browser version to create
 cache-backup.json. In this app, open Settings > Backup > Import backup and select
 that JSON file.
 Added EXE files download in a browser; browsers cannot launch Windows programs.
+Some game sites block iframe embedding. The Wasm Arcade GTA 5 page opens in a new
+tab; allow popups for Cache if prompted.

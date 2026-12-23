@@ -1562,8 +1562,11 @@ document.getElementById('full').onclick=function(){window.open('https://www.yout
 async function play(g){
  if(!g)return toast('Nothing to play');
  if(g.type==='exe')return downloadExe(g);
+ if(g.type==='web'&&/^https:\/\/(?:www\.)?wasmarcade\.com\/gta-5(?:[/?#]|$)/i.test(g.url)){
+  const w=window.open('about:blank','_blank');if(w){w.opener=null;w.location.replace(g.url)}else toast('Allow popups to open '+g.name);return
+ }
  detailId=null;
- if(g.type==='external'){const w=window.open(g.url,'_blank','noopener');if(w)w.opener=null;else toast('Allow popups to open '+g.name);return}
+ if(g.type==='external'){const w=window.open('about:blank','_blank');if(w){w.opener=null;w.location.replace(g.url)}else toast('Allow popups to open '+g.name);return}
  if(g.type==='tube'){const x=S.videos.find(v=>v.key===S.last)||S.videos.at(-1);if(x)return watch(x.key);
   // open YouTube site locked in player like a game
   g={...g,type:'app',url:'https://www.youtube.com/'}}
